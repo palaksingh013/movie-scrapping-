@@ -1,0 +1,26 @@
+place,movie_title,year,rating,star_cast
+1,1. The Shawshank Redemption,N/A,9.3,N/A
+2,2. The Godfather,N/A,9.2,N/A
+3,3. The Dark Knight,N/A,9.1,N/A
+4,4. The Godfather Part II,N/A,9.0,N/A
+5,5. 12 Angry Men,N/A,9.0,N/A
+6,6. The Lord of the Rings: The Return of the King,N/A,9.0,N/A
+7,7. Schindler's List,N/A,9.0,N/A
+8,8. Pulp Fiction,N/A,8.8,N/A
+9,9. The Lord of the Rings: The Fellowship of the Ring,N/A,8.9,N/A
+10,"10. The Good, the Bad and the Ugly",N/A,8.8,N/A
+11,11. Forrest Gump,N/A,8.8,N/A
+12,12. The Lord of the Rings: The Two Towers,N/A,8.8,N/A
+13,13. Fight Club,N/A,8.8,N/A
+14,14. Inception,N/A,8.8,N/A
+15,15. Star Wars: Episode V - The Empire Strikes Back,N/A,8.7,N/A
+16,16. The Matrix,N/A,8.7,N/A
+17,17. Goodfellas,N/A,8.7,N/A
+18,18. Interstellar,N/A,8.7,N/A
+19,19. One Flew Over the Cuckoo's Nest,N/A,8.7,N/A
+20,20. Se7en,N/A,8.6,N/A
+21,21. It's a Wonderful Life,N/A,8.6,N/A
+22,22. The Silence of the Lambs,N/A,8.6,N/A
+23,23. Seven Samurai,N/A,8.6,N/A
+24,24. Saving Private Ryan,N/A,8.6,N/A
+25,25. The Green Mile,N/A,8.6,N/A
